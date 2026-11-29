@@ -153,15 +153,3 @@ On a real phone, Windows Firewall must allow incoming connections on port 8000. 
 ## Data sources and references
 
 Prevalence and background information come from published studies and public sources, including PubMed literature on sickle cell, G6PD deficiency and thalassemia in Odisha, NFHS-5, the Census of India, and the NCVBDC and Malaria Atlas Project for malaria burden. Check each source before relying on it.
-
-## Disclaimer
-
-This project is for learning and research. It is not a medical device and must not be used to diagnose, treat or rule out any condition. If you or someone in your family may have a blood disorder, see a doctor and ask about confirmatory testing.
-
-## License
-
-[Add your license here, for example MIT.]
-
-## Author
-
-[Your name]
